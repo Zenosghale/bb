@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zenos Pro Portal</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+.sidebar{
+width:250px;
+background:rgba(255,255,255,0.05);
+padding:20px;
+backdrop-filter:blur(10px);
+}
+
+.sidebar h2{
+color:#00d4ff;
+margin-bottom:20px;
+}
+
+.sidebar li{
+list-style:none;
+padding:10px;
+margin:10px 0;
+cursor:pointer;
+border-radius:8px;
+transition:0.3s;
+}
+
+.sidebar li:hover{
+background:#00d4ff;
+color:black;
+}
+
+main{
+flex:1;
+padding:20px;
+overflow-y:auto;
+}
+
+.card{
+display:none;
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+animation:fade 0.5s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+video,img{
+width:100%;
+max-width:500px;
+margin-top:15px;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+<h2>Zenos Portal</h2>
+<ul>
+<li onclick="show('corruption')">🚨 Corruption</li>
+<li onclick="show('farming')">🌾 Farming</li>
+<li onclick="show('trafficking')">🚨 Trafficking</li>
+<li onclick="show('marketing')">💻 Marketing</li>
+<li onclick="show('space')">🚀 Space</li>
+</ul>
+</aside>
+
+<main>
+
+<!-- CORRUPTION -->
+<section id="corruption" class="card">
+<h1>Corruption</h1>
+<video controls src="videos/corruption.mp4"></video>
+
+<p><b>Introduction:</b><br>
+Corruption is the misuse of power or authority for personal gain and is considered one of the biggest challenges in modern society. It affects political, economic, and social systems in negative ways and slows down national development. Corruption creates inequality by giving unfair advantages to powerful individuals while ordinary citizens suffer. It reduces efficiency in public services and delays important processes. Trust between citizens and the government is weakened due to corrupt practices. It exists in many forms such as bribery, fraud, and embezzlement. Therefore, controlling corruption is essential for fairness and sustainable development.
+</p>
+
+<p><b>Bribery:</b><br>
+Bribery is the act of giving or receiving money or favors to influence decisions unfairly. It is one of the most common forms of corruption found in many sectors. Government officials may accept bribes to approve illegal work or provide faster services. This creates injustice because only those who can pay benefit from the system. Bribery reduces trust in institutions and promotes unethical behavior. It also weakens the rule of law and encourages further corruption. Therefore, strict punishment and strong monitoring systems are required to control bribery.
+</p>
+
+<p><b>Conclusion:</b><br>
+In conclusion, corruption is a serious issue that affects development and social justice. It creates inequality, reduces efficiency, and damages trust in institutions. Governments must enforce strict laws and ensure transparency in all sectors. Public awareness and education can help reduce corrupt practices. Citizens should refuse to participate in corruption and report illegal activities. Technology can also help reduce human interference and improve monitoring. Therefore, combined efforts are needed to build a corruption-free society.
+</p>
+
+<img src="images/c1.jpg">
+</section>
+
+<!-- FARMING -->
+<section id="farming" class="card">
+<h1>Farming</h1>
+<video controls src="videos/farming.mp4"></video>
+
+<p><b>Introduction:</b><br>
+Farming is the practice of growing crops and raising animals for food and other products essential for human life. It is one of the oldest occupations and remains important even today. Agriculture supports the economy and provides employment to millions of people. It ensures food security and survival of the population. Modern techniques have improved productivity and efficiency. Technology plays a key role in transforming traditional farming methods. Therefore, farming is considered the backbone of many economies.
+</p>
+
+<p><b>Modern Farming:</b><br>
+Modern farming involves the use of machines, fertilizers, irrigation systems, and advanced technology. It increases production and reduces manual labor. Farmers can grow more crops in less time using improved techniques. Technology helps manage resources efficiently and improves crop quality. However, overuse of chemicals can harm the environment. Sustainable farming practices are necessary to protect nature. Therefore, balance between technology and environment is important.
+</p>
+
+<p><b>Conclusion:</b><br>
+In conclusion, farming is essential for human survival and economic development. It provides food, employment, and raw materials for industries. Governments should support farmers with subsidies and modern tools. Sustainable practices must be encouraged to protect the environment. Education and training can improve farming techniques. Technology will continue to play a major role in agriculture. Therefore, strengthening farming is important for future growth.
+</p>
+
+<img src="images/f1.jpg">
+</section>
+
+<!-- TRAFFICKING -->
+<section id="trafficking" class="card">
+<h1>Human Trafficking</h1>
+<video controls src="videos/trafficking.mp4"></video>
+
+<p><b>Introduction:</b><br>
+Human trafficking is the illegal trade of people for forced labor and exploitation. It is a serious violation of human rights affecting millions worldwide. Victims are often deceived or forced into dangerous situations. Poverty and lack of education increase vulnerability. It is a global issue requiring strong action. Awareness and prevention are important to stop trafficking. Therefore, strict measures are needed to eliminate it.
+</p>
+
+<p><b>Causes:</b><br>
+Poverty is one of the main causes of human trafficking as people seek better opportunities. Lack of education makes individuals unaware of risks. Traffickers target vulnerable groups and exploit them. Unemployment also contributes to the problem. Weak law enforcement allows traffickers to operate. Awareness programs can help reduce cases. Therefore, addressing root causes is important.
+</p>
+
+<p><b>Conclusion:</b><br>
+In conclusion, human trafficking is a serious global problem that needs urgent attention. Governments must enforce strict laws and punish offenders. Society should support victims and help them recover. Awareness campaigns can educate people about risks. International cooperation is also necessary. Therefore, collective effort is required to end trafficking.
+</p>
+
+<img src="images/t1.jpg">
+</section>
+
+<!-- MARKETING -->
+<section id="marketing" class="card">
+<h1>Online Marketing</h1>
+<video controls src="videos/marketing.mp4"></video>
+
+<p><b>Introduction:</b><br>
+Online marketing is the promotion of products and services using digital platforms. It has become essential in modern business strategies. It allows companies to reach global audiences at low cost. Digital marketing is fast and measurable. Businesses can track performance and improve strategies. It provides many opportunities for growth. Therefore, online marketing is important today.
+</p>
+
+<p><b>Social Media:</b><br>
+Social media platforms are widely used for marketing and promotion. Businesses create content to engage users and increase sales. It helps build brand awareness and customer relationships. Creative content attracts more audience. Interaction improves trust and loyalty. Therefore, social media is a powerful tool.
+</p>
+
+<p><b>Conclusion:</b><br>
+In conclusion, online marketing is a powerful tool for business growth. It helps reach a large audience and increase sales. Digital platforms provide many opportunities. Creativity and skills are important for success. Businesses must adapt to trends. Therefore, online marketing will continue to grow.
+</p>
+
+<img src="images/m1.jpg">
+</section>
+
+<!-- SPACE -->
+<section id="space" class="card">
+<h1>Space</h1>
+<video controls src="videos/space.mp4"></video>
+
+<p><b>Introduction:</b><br>
+Space is the vast region beyond Earth containing planets, stars, and galaxies. It is studied through astronomy. Space exploration helps us understand the universe. It has led to many technological advancements. Scientists use spacecraft and telescopes. It is a fascinating field. Therefore, space study is important.
+</p>
+
+<p><b>Planets & Stars:</b><br>
+Planets revolve around stars and have unique features. Earth supports life. Stars produce light and energy. The Sun is closest to Earth. Studying them helps understand the universe. Space missions collect data. Therefore, they are important.
+</p>
+
+<p><b>Conclusion:</b><br>
+In conclusion, space is vast and full of discoveries. It helps improve science and technology. Exploration benefits life on Earth. Future missions will bring new knowledge. Therefore, studying space is important for progress.
+</p>
+
+<img src="images/s1.jpg">
+</section>
+
+</main>
+
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.card').forEach(c=>c.style.display='none');
+document.getElementById(id).style.display='block';
+}
+show('corruption');
+</script>
+
+</body>
+</html>
